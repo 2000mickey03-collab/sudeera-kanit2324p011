@@ -1,1 +1,3 @@
-# sudeera-kanit2324p011
+My Name:sudeera kumara
+Course:INDIT
+This is my gitHUB lab work.
